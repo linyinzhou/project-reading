@@ -1,10 +1,70 @@
 {
-  "generated_at": "2026-12-06T16:01:29+08:00",
+  "generated_at": "2026-12-07T16:48:58+08:00",
   "timezone": "Asia/Shanghai",
   "fetched_count": 95,
-  "matched_count": 71,
+  "matched_count": 72,
   "source_errors": [],
   "books": [
+    {
+      "id": "9dc0079dc4eeb1ce",
+      "title": "近代中国商业的发展",
+      "link": "https://book.douban.com/subject/38190064/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "科大卫",
+      "published": "2026-9",
+      "summary": "广东人民出版社 / 78.00元 / 精装",
+      "discovered_at": "2026-12-07T16:48:58+08:00"
+    },
+    {
+      "id": "4a4ac2deec7193b8",
+      "title": "亲爱的朋友，亲爱的园丁：生活与园艺通信集",
+      "link": "https://book.douban.com/subject/39019703/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[英]克里斯托弗·劳埃德 / [英]贝丝·查托",
+      "published": "2026-12",
+      "summary": "上海文艺出版社 / 78.00 / 平装",
+      "discovered_at": "2026-12-07T16:48:58+08:00"
+    },
+    {
+      "id": "410e1ddc022f7faf",
+      "title": "中国美术与朝代时间",
+      "link": "https://book.douban.com/subject/38522006/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "[美] 巫鸿",
+      "published": "2026-12",
+      "summary": "生活·读书·新知三联书店 / 128.00元 / 精装",
+      "discovered_at": "2026-12-07T16:48:58+08:00"
+    },
+    {
+      "id": "665601f7cbca6ee2",
+      "title": "堂吉诃德：袖珍插图本",
+      "link": "https://book.douban.com/subject/38990624/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[西] 塞万提斯",
+      "published": "2026-11",
+      "summary": "云南人民出版社 / 138.00元 / 平装",
+      "discovered_at": "2026-12-07T16:48:58+08:00"
+    },
+    {
+      "id": "543fbdea275cb62c",
+      "title": "寻宋：读史访古十万里",
+      "link": "https://book.douban.com/subject/39019798/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "吴铮强",
+      "published": "2026-10-30",
+      "summary": "重庆出版社 / 89.00 / 精装",
+      "discovered_at": "2026-12-07T16:48:58+08:00"
+    },
+    {
+      "id": "c8f1a0be1db8eab6",
+      "title": "数种知觉",
+      "link": "https://book.douban.com/subject/38561741/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[英] 安吉拉·卡特",
+      "published": "2026-10",
+      "summary": "北京联合出版公司 / 56 / 空脊锁线平装",
+      "discovered_at": "2026-12-07T16:48:58+08:00"
+    },
     {
       "id": "ee0b20690a38677e",
       "title": "语言为镜：语言如何折射出不同的世界",
@@ -426,16 +486,6 @@
       "discovered_at": "2026-12-02T00:31:33+08:00"
     },
     {
-      "id": "916c63a1cbfaffd4",
-      "title": "浮生若梦：沈复和他的美学世界：沈复和他的美学世界",
-      "link": "https://book.douban.com/subject/38672682/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "刘晗",
-      "published": "2026-9",
-      "summary": "广西师范大学出版社 / 72 / 精装",
-      "discovered_at": "2026-11-30T16:53:51+08:00"
-    },
-    {
       "id": "24c021102e40809e",
       "title": "我们还不错：安东尼·霍普金斯自传",
       "link": "https://book.douban.com/subject/38611075/",
@@ -443,56 +493,6 @@
       "author": "[英] 安东尼·霍普金斯",
       "published": "2026-9",
       "summary": "北京联合出版公司 / 118 / 精装",
-      "discovered_at": "2026-11-30T16:53:51+08:00"
-    },
-    {
-      "id": "5bc1a3cf5363d630",
-      "title": "巴贝特的盛宴",
-      "link": "https://book.douban.com/subject/38612695/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[丹]凯伦·布里克森",
-      "published": "2026-9",
-      "summary": "海峡文艺出版社 / 38.00 / 平装",
-      "discovered_at": "2026-11-30T16:53:51+08:00"
-    },
-    {
-      "id": "c39b2a46535a2736",
-      "title": "四大门",
-      "link": "https://book.douban.com/subject/38594511/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "李慰祖 著 / 周星 补编",
-      "published": "2026-9",
-      "summary": "崇文书局 / 66.00元 / 平装",
-      "discovered_at": "2026-11-30T16:53:51+08:00"
-    },
-    {
-      "id": "41333bb2da43af5f",
-      "title": "未失之物的经济学",
-      "link": "https://book.douban.com/subject/39000303/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[加] 安妮·卡森",
-      "published": "2026-11",
-      "summary": "四川人民出版社 / 58.00 / 平装",
-      "discovered_at": "2026-11-30T16:53:51+08:00"
-    },
-    {
-      "id": "771ec61b2dcf6813",
-      "title": "如果痛苦是重力",
-      "link": "https://book.douban.com/subject/38614781/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[韩] 李炫姃 / [韩] 河美娜",
-      "published": "2026-11",
-      "summary": "新星出版社 / 49.00元 / 平装",
-      "discovered_at": "2026-11-30T16:53:51+08:00"
-    },
-    {
-      "id": "e27ad0c47e835cbd",
-      "title": "主权的诞生：君主、法学家与主权理论（1158—1603）",
-      "link": "https://book.douban.com/subject/37494221/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "郭逸豪",
-      "published": "2026-10",
-      "summary": "商务印书馆 / 98.00 / 平装",
       "discovered_at": "2026-11-30T16:53:51+08:00"
     }
   ]
