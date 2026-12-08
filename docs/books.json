@@ -1,10 +1,80 @@
 {
-  "generated_at": "2026-12-07T16:48:58+08:00",
+  "generated_at": "2026-12-08T19:10:39+08:00",
   "timezone": "Asia/Shanghai",
   "fetched_count": 95,
   "matched_count": 72,
   "source_errors": [],
   "books": [
+    {
+      "id": "e8c537412bc3b2c2",
+      "title": "没有男人的艺术史",
+      "link": "https://book.douban.com/subject/38592511/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "[英] 凯蒂·赫塞尔",
+      "published": "2026-11",
+      "summary": "北京日报出版社 / 148.00元 / 平装",
+      "discovered_at": "2026-12-08T19:10:39+08:00"
+    },
+    {
+      "id": "771ec61b2dcf6813",
+      "title": "如果痛苦是重力",
+      "link": "https://book.douban.com/subject/38614781/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[韩] 李炫姃 / [韩] 河美娜",
+      "published": "2026-11",
+      "summary": "新星出版社 / 49.00元 / 平装",
+      "discovered_at": "2026-12-08T19:10:39+08:00"
+    },
+    {
+      "id": "45cbb7a1ab7adc7c",
+      "title": "凯尔特的薄暮",
+      "link": "https://book.douban.com/subject/38673137/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[爱尔兰] W. B.叶芝",
+      "published": "2026-11",
+      "summary": "上海译文出版社 / 68 / 精装",
+      "discovered_at": "2026-12-08T19:10:39+08:00"
+    },
+    {
+      "id": "396f1c3574697cdf",
+      "title": "严密监视的列车",
+      "link": "https://book.douban.com/subject/38608108/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[捷克] 博胡米尔·赫拉巴尔",
+      "published": "2026-11",
+      "summary": "广西师范大学出版社 / 39.80元 / 精装",
+      "discovered_at": "2026-12-08T19:10:39+08:00"
+    },
+    {
+      "id": "e079c61f75b450cd",
+      "title": "都是普鲁斯特的错",
+      "link": "https://book.douban.com/subject/38651061/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[意] 路易吉·马莱巴",
+      "published": "2026-10",
+      "summary": "人民文学出版社 / 59.00元 / 平装",
+      "discovered_at": "2026-12-08T19:10:39+08:00"
+    },
+    {
+      "id": "1444835bf7a70275",
+      "title": "身体与命运：明代的相术",
+      "link": "https://book.douban.com/subject/38991222/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "王兴",
+      "published": "2026-10",
+      "summary": "复旦大学出版社 / 89.00元 / 精装",
+      "discovered_at": "2026-12-08T19:10:39+08:00"
+    },
+    {
+      "id": "263736e05044f60d",
+      "title": "自由之火：黑暗时代的哲学救赎 1933—1943",
+      "link": "https://book.douban.com/subject/38616053/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[德] 沃尔夫拉姆·艾伦伯格",
+      "published": "2026-10",
+      "summary": "上海文艺出版社 / 88.00元 / 平装",
+      "discovered_at": "2026-12-08T19:10:39+08:00"
+    },
     {
       "id": "9dc0079dc4eeb1ce",
       "title": "近代中国商业的发展",
@@ -484,16 +554,6 @@
       "published": "2026-10",
       "summary": "九州出版社 / 98 / 精装",
       "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
-      "id": "24c021102e40809e",
-      "title": "我们还不错：安东尼·霍普金斯自传",
-      "link": "https://book.douban.com/subject/38611075/",
-      "source": "豆瓣新书速递 · 艺术设计",
-      "author": "[英] 安东尼·霍普金斯",
-      "published": "2026-9",
-      "summary": "北京联合出版公司 / 118 / 精装",
-      "discovered_at": "2026-11-30T16:53:51+08:00"
     }
   ]
 }
