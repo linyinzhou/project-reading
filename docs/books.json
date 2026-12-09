@@ -1,10 +1,80 @@
 {
-  "generated_at": "2026-12-08T19:10:39+08:00",
+  "generated_at": "2026-12-09T19:53:36+08:00",
   "timezone": "Asia/Shanghai",
-  "fetched_count": 95,
-  "matched_count": 72,
+  "fetched_count": 92,
+  "matched_count": 71,
   "source_errors": [],
   "books": [
+    {
+      "id": "4ddfa2d726520908",
+      "title": "我是肖大妹：一个普通农妇的人生画传",
+      "link": "https://book.douban.com/subject/39032632/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "肖大妹",
+      "published": "2026-12",
+      "summary": "广西师范大学出版社 / 88.00元 / 精装",
+      "discovered_at": "2026-12-09T19:53:36+08:00"
+    },
+    {
+      "id": "ba59773cd1b91fa7",
+      "title": "乡愁",
+      "link": "https://book.douban.com/subject/38595087/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[德] 赫尔曼·黑塞",
+      "published": "2026-11-1",
+      "summary": "文汇出版社 / 39.00元 / 平装",
+      "discovered_at": "2026-12-09T19:53:36+08:00"
+    },
+    {
+      "id": "41333bb2da43af5f",
+      "title": "未失之物的经济学",
+      "link": "https://book.douban.com/subject/39000303/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[加] 安妮·卡森",
+      "published": "2026-11",
+      "summary": "四川人民出版社 / 58.00 / 平装",
+      "discovered_at": "2026-12-09T19:53:36+08:00"
+    },
+    {
+      "id": "62209d9c8f7d742e",
+      "title": "爱的话语是想象界的话语：重读罗兰·巴特",
+      "link": "https://book.douban.com/subject/38674765/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "吴琼",
+      "published": "2026-10",
+      "summary": "上海三联书店 / 78.00元 / 双封空脊锁线",
+      "discovered_at": "2026-12-09T19:53:36+08:00"
+    },
+    {
+      "id": "71abacd260bb6d1c",
+      "title": "意义的诞生与消亡",
+      "link": "https://book.douban.com/subject/38671942/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[美] 厄内斯特·贝克尔",
+      "published": "2026-10",
+      "summary": "东方出版中心 / 88.00元 / 平装",
+      "discovered_at": "2026-12-09T19:53:36+08:00"
+    },
+    {
+      "id": "434c71ac01265195",
+      "title": "寒山之上：一位唐代隐士的诗与觉悟之境",
+      "link": "https://book.douban.com/subject/38540719/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[美] 罗吉伟",
+      "published": "2026-10",
+      "summary": "东方出版中心 / 82元",
+      "discovered_at": "2026-12-09T19:53:36+08:00"
+    },
+    {
+      "id": "45d037fffeede587",
+      "title": "他者的单语状况，或起源的补缀",
+      "link": "https://book.douban.com/subject/38991971/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[法]雅克·德里达",
+      "published": "2026-10",
+      "summary": "西北大学出版社 / 56.00元 / 精装",
+      "discovered_at": "2026-12-09T19:53:36+08:00"
+    },
     {
       "id": "e8c537412bc3b2c2",
       "title": "没有男人的艺术史",
@@ -456,26 +526,6 @@
       "discovered_at": "2026-12-03T05:55:56+08:00"
     },
     {
-      "id": "cda826c661f31a2e",
-      "title": "从农民到法国公民：法国农民的现代化（1870—1914）",
-      "link": "https://book.douban.com/subject/38616060/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[美]尤金·韦伯",
-      "published": "2026-12",
-      "summary": "北京大学出版社 / 148.00元 / 平装",
-      "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
-      "id": "0e39cad7f9f6fccf",
-      "title": "赌徒",
-      "link": "https://book.douban.com/subject/38589692/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[俄]陀思妥耶夫斯基",
-      "published": "2026-11-1",
-      "summary": "文汇出版社 / 45.00元 / 平装",
-      "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
       "id": "2674778cfe8479bb",
       "title": "被偷走的树",
       "link": "https://book.douban.com/subject/38627394/",
@@ -493,66 +543,6 @@
       "author": "[法] 皮埃尔·勒马奎斯",
       "published": "2026-11",
       "summary": "北京联合出版公司 / 139.00元 / 平装",
-      "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
-      "id": "67bb908065867b9a",
-      "title": "北洋县官：1912—1928年的县知事群像",
-      "link": "https://book.douban.com/subject/39041664/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "杜佩红",
-      "published": "2026-11",
-      "summary": "江苏人民出版社 / 78 / 精装",
-      "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
-      "id": "e7deb27b044fc8f9",
-      "title": "一生一敦煌：常沙娜人生自述",
-      "link": "https://book.douban.com/subject/38938095/",
-      "source": "豆瓣新书速递 · 艺术设计",
-      "author": "常沙娜",
-      "published": "2026-10-12",
-      "summary": "中信出版集团 / 138 / 精装",
-      "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
-      "id": "22a858b751b799b3",
-      "title": "白居易与柳宗元：混沌尘世 生命赞歌",
-      "link": "https://book.douban.com/subject/38218975/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[日] 下定雅弘",
-      "published": "2026-10-1",
-      "summary": "江苏人民出版社 / 72 / 平装",
-      "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
-      "id": "5dd7e8de9b52f979",
-      "title": "热月巴黎：罗伯斯庇尔的最后24小时",
-      "link": "https://book.douban.com/subject/38501752/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[英] 科林·琼斯",
-      "published": "2026-10",
-      "summary": "译林出版社 / 108 / 精装",
-      "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
-      "id": "282dc26f38dfa27d",
-      "title": "斩生活记",
-      "link": "https://book.douban.com/subject/38935273/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "殳俏",
-      "published": "2026-10",
-      "summary": "湖南文艺出版社 / 58 / 平装",
-      "discovered_at": "2026-12-02T00:31:33+08:00"
-    },
-    {
-      "id": "4925e6c6f3dd7d88",
-      "title": "抒情之声的活力：从汉末到唐的诗歌",
-      "link": "https://book.douban.com/subject/36514915/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "",
-      "published": "2026-10",
-      "summary": "九州出版社 / 98 / 精装",
       "discovered_at": "2026-12-02T00:31:33+08:00"
     }
   ]
