@@ -1,10 +1,80 @@
 {
-  "generated_at": "2026-12-12T23:00:37+08:00",
+  "generated_at": "2026-12-13T21:46:03+08:00",
   "timezone": "Asia/Shanghai",
   "fetched_count": 92,
-  "matched_count": 72,
+  "matched_count": 71,
   "source_errors": [],
   "books": [
+    {
+      "id": "f1da7e787ff30022",
+      "title": "蘑菇梦谭",
+      "link": "https://book.douban.com/subject/38552212/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[日] 高原英理",
+      "published": "2026-11",
+      "summary": "新星出版社 / 56.00元 / 精装",
+      "discovered_at": "2026-12-13T21:46:03+08:00"
+    },
+    {
+      "id": "38c6a29a9ac927b6",
+      "title": "汉画像的世界：图像与谶纬美学",
+      "link": "https://book.douban.com/subject/37502399/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "朱存明 等",
+      "published": "2026-11",
+      "summary": "商务印书馆 / 188.00元 / 精装",
+      "discovered_at": "2026-12-13T21:46:03+08:00"
+    },
+    {
+      "id": "961af4167bcf70fc",
+      "title": "新事物是如何诞生的？",
+      "link": "https://book.douban.com/subject/38927429/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[英] 艾伦·麦克法兰",
+      "published": "2026-11",
+      "summary": "中信出版社 / 69.00元 / 精装",
+      "discovered_at": "2026-12-13T21:46:03+08:00"
+    },
+    {
+      "id": "21ad411f5ff1873f",
+      "title": "艺术重要：海德格尔《艺术作品的本源》评注",
+      "link": "https://book.douban.com/subject/38546500/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "[美] 卡斯滕·哈里斯",
+      "published": "2026-10",
+      "summary": "上海人民出版社 / 78.00元 / 平装",
+      "discovered_at": "2026-12-13T21:46:03+08:00"
+    },
+    {
+      "id": "db8d43b47643e270",
+      "title": "离地生根：植物、边界与归属之间",
+      "link": "https://book.douban.com/subject/38408074/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[加] 李洁珂（Jessica J. Lee）",
+      "published": "2026-10",
+      "summary": "上海书店出版社 / 65元 / 平装",
+      "discovered_at": "2026-12-13T21:46:03+08:00"
+    },
+    {
+      "id": "f37eb32cc403d43b",
+      "title": "浊污之杯",
+      "link": "https://book.douban.com/subject/38460768/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[美] 罗柏·杰克森·班奈特",
+      "published": "2026-10",
+      "summary": "天地出版社 / 84.00元 / 平装",
+      "discovered_at": "2026-12-13T21:46:03+08:00"
+    },
+    {
+      "id": "d79a437fdbc293b0",
+      "title": "冲突中的族群",
+      "link": "https://book.douban.com/subject/37264911/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[美] 唐纳德·L.霍罗威茨",
+      "published": "2026-10",
+      "summary": "译林出版社 / 188元 / 平装",
+      "discovered_at": "2026-12-13T21:46:03+08:00"
+    },
     {
       "id": "7aa92aef10c86314",
       "title": "马格利特的思想实验室",
@@ -444,66 +514,6 @@
       "published": "2026-10",
       "summary": "北京联合出版公司 / 56 / 空脊锁线平装",
       "discovered_at": "2026-12-07T16:48:58+08:00"
-    },
-    {
-      "id": "ee0b20690a38677e",
-      "title": "语言为镜：语言如何折射出不同的世界",
-      "link": "https://book.douban.com/subject/38672038/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[以] 盖伊·多伊彻",
-      "published": "2026-11",
-      "summary": "北京联合出版公司 / 72.00元 / 平装",
-      "discovered_at": "2026-12-06T16:01:29+08:00"
-    },
-    {
-      "id": "6422fe5e029221f8",
-      "title": "父权制的起源",
-      "link": "https://book.douban.com/subject/39003126/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[奥] 格尔达·勒纳",
-      "published": "2026-11",
-      "summary": "民主与建设出版社 / 86.00元 / 精装",
-      "discovered_at": "2026-12-06T16:01:29+08:00"
-    },
-    {
-      "id": "3eaa06bd53ec430d",
-      "title": "伟大的异乡人：福柯论文学与语言",
-      "link": "https://book.douban.com/subject/38446081/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[法] 米歇尔·福柯",
-      "published": "2026-11",
-      "summary": "生活·读书·新知三联书店 / 52.00元 / 平装",
-      "discovered_at": "2026-12-06T16:01:29+08:00"
-    },
-    {
-      "id": "0677b17b1e436b80",
-      "title": "穷亲戚",
-      "link": "https://book.douban.com/subject/38644894/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[俄] 柳德米拉·乌利茨卡娅",
-      "published": "2026-10",
-      "summary": "湖南文艺出版社 / 58.00元 / 精装",
-      "discovered_at": "2026-12-06T16:01:29+08:00"
-    },
-    {
-      "id": "bb883981367dfd2e",
-      "title": "歧途",
-      "link": "https://book.douban.com/subject/37938903/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[美] 乔伊斯·卡罗尔·欧茨",
-      "published": "2026-10",
-      "summary": "北京联合出版公司 / 88.00元 / 平装",
-      "discovered_at": "2026-12-06T16:01:29+08:00"
-    },
-    {
-      "id": "1515973cc4f78b9b",
-      "title": "撒哈拉的故事（纪念版）",
-      "link": "https://book.douban.com/subject/38460953/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "三毛",
-      "published": "2026-10",
-      "summary": "南海出版公司 / 88.00元 / 精装",
-      "discovered_at": "2026-12-06T16:01:29+08:00"
     },
     {
       "id": "30e42cbb30954b13",
