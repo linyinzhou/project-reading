@@ -1,10 +1,90 @@
 {
-  "generated_at": "2026-12-13T21:46:03+08:00",
+  "generated_at": "2026-12-14T22:46:43+08:00",
   "timezone": "Asia/Shanghai",
-  "fetched_count": 92,
-  "matched_count": 71,
+  "fetched_count": 93,
+  "matched_count": 74,
   "source_errors": [],
   "books": [
+    {
+      "id": "8226d34b308d40d5",
+      "title": "不适之地",
+      "link": "https://book.douban.com/subject/38560468/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[美] 裘帕·拉希莉",
+      "published": "2026-12",
+      "summary": "浙江文艺出版社 / 69.00元 / 平装",
+      "discovered_at": "2026-12-14T22:46:43+08:00"
+    },
+    {
+      "id": "e2cc9a2f28f062e7",
+      "title": "楚弓计划",
+      "link": "https://book.douban.com/subject/37308184/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "马伯庸",
+      "published": "2026-11-1",
+      "summary": "上海文艺出版社 / 56 / 平装",
+      "discovered_at": "2026-12-14T22:46:43+08:00"
+    },
+    {
+      "id": "91661c58b05e9fc3",
+      "title": "螃蟹挥钳而来",
+      "link": "https://book.douban.com/subject/38904204/",
+      "source": "豆瓣新书速递 · 社会纪实",
+      "author": "杨雪菲",
+      "published": "2026-11",
+      "summary": "人民文学出版社 / 46 / 平装",
+      "discovered_at": "2026-12-14T22:46:43+08:00"
+    },
+    {
+      "id": "19f1e359d7506610",
+      "title": "艺术的精神疗愈",
+      "link": "https://book.douban.com/subject/38177157/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "[法] 皮埃尔·勒马奎斯",
+      "published": "2026-11",
+      "summary": "北京联合出版公司 / 139.00元 / 平装",
+      "discovered_at": "2026-12-14T22:46:43+08:00"
+    },
+    {
+      "id": "67bb908065867b9a",
+      "title": "北洋县官：1912—1928年的县知事群像",
+      "link": "https://book.douban.com/subject/39041664/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "杜佩红",
+      "published": "2026-11",
+      "summary": "江苏人民出版社 / 78 / 精装",
+      "discovered_at": "2026-12-14T22:46:43+08:00"
+    },
+    {
+      "id": "45e9e0e88d1480b2",
+      "title": "你的来信是我的历险：弗吉尼亚·伍尔夫与利顿·斯特雷奇通信集",
+      "link": "https://book.douban.com/subject/38672019/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[英] 弗吉尼亚·伍尔夫 / [英] 利顿·斯特雷奇",
+      "published": "2026-11",
+      "summary": "上海译文出版社 / 66 / 精装",
+      "discovered_at": "2026-12-14T22:46:43+08:00"
+    },
+    {
+      "id": "22a858b751b799b3",
+      "title": "白居易与柳宗元：混沌尘世 生命赞歌",
+      "link": "https://book.douban.com/subject/38218975/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[日] 下定雅弘",
+      "published": "2026-10-1",
+      "summary": "江苏人民出版社 / 72 / 平装",
+      "discovered_at": "2026-12-14T22:46:43+08:00"
+    },
+    {
+      "id": "2604aa6a05974a05",
+      "title": "日瓦戈医生",
+      "link": "https://book.douban.com/subject/38414854/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[苏] 鲍里斯·帕斯捷尔纳克",
+      "published": "2026-10",
+      "summary": "广西师范大学出版社 / 198.00元 / 精装",
+      "discovered_at": "2026-12-14T22:46:43+08:00"
+    },
     {
       "id": "f1da7e787ff30022",
       "title": "蘑菇梦谭",
@@ -39,7 +119,7 @@
       "id": "21ad411f5ff1873f",
       "title": "艺术重要：海德格尔《艺术作品的本源》评注",
       "link": "https://book.douban.com/subject/38546500/",
-      "source": "豆瓣新书速递 · 艺术设计",
+      "source": "豆瓣新书速递 · 历史文化",
       "author": "[美] 卡斯滕·哈里斯",
       "published": "2026-10",
       "summary": "上海人民出版社 / 78.00元 / 平装",
@@ -456,16 +536,6 @@
       "discovered_at": "2026-12-08T19:10:39+08:00"
     },
     {
-      "id": "9dc0079dc4eeb1ce",
-      "title": "近代中国商业的发展",
-      "link": "https://book.douban.com/subject/38190064/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "科大卫",
-      "published": "2026-9",
-      "summary": "广东人民出版社 / 78.00元 / 精装",
-      "discovered_at": "2026-12-07T16:48:58+08:00"
-    },
-    {
       "id": "4a4ac2deec7193b8",
       "title": "亲爱的朋友，亲爱的园丁：生活与园艺通信集",
       "link": "https://book.douban.com/subject/39019703/",
@@ -484,46 +554,6 @@
       "published": "2026-12",
       "summary": "生活·读书·新知三联书店 / 128.00元 / 精装",
       "discovered_at": "2026-12-07T16:48:58+08:00"
-    },
-    {
-      "id": "665601f7cbca6ee2",
-      "title": "堂吉诃德：袖珍插图本",
-      "link": "https://book.douban.com/subject/38990624/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[西] 塞万提斯",
-      "published": "2026-11",
-      "summary": "云南人民出版社 / 138.00元 / 平装",
-      "discovered_at": "2026-12-07T16:48:58+08:00"
-    },
-    {
-      "id": "543fbdea275cb62c",
-      "title": "寻宋：读史访古十万里",
-      "link": "https://book.douban.com/subject/39019798/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "吴铮强",
-      "published": "2026-10-30",
-      "summary": "重庆出版社 / 89.00 / 精装",
-      "discovered_at": "2026-12-07T16:48:58+08:00"
-    },
-    {
-      "id": "c8f1a0be1db8eab6",
-      "title": "数种知觉",
-      "link": "https://book.douban.com/subject/38561741/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[英] 安吉拉·卡特",
-      "published": "2026-10",
-      "summary": "北京联合出版公司 / 56 / 空脊锁线平装",
-      "discovered_at": "2026-12-07T16:48:58+08:00"
-    },
-    {
-      "id": "30e42cbb30954b13",
-      "title": "失败：如何踉跄前行",
-      "link": "https://book.douban.com/subject/38913518/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[法] 克拉罗",
-      "published": "2026-12",
-      "summary": "中信出版社 / 42.80元 / 平装",
-      "discovered_at": "2026-12-04T09:22:57+08:00"
     }
   ]
 }
