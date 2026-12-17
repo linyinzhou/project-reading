@@ -1,10 +1,80 @@
 {
-  "generated_at": "2026-12-16T19:53:31+08:00",
+  "generated_at": "2026-12-17T14:26:07+08:00",
   "timezone": "Asia/Shanghai",
-  "fetched_count": 91,
+  "fetched_count": 92,
   "matched_count": 71,
   "source_errors": [],
   "books": [
+    {
+      "id": "390fe6e1c10f14d1",
+      "title": "流动的草原：联结欧亚的人群与思想",
+      "link": "https://book.douban.com/subject/38936014/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[澳] 沃里克·鲍尔",
+      "published": "2027-1",
+      "summary": "北京大学出版社 / 178.00元",
+      "discovered_at": "2026-12-17T14:26:07+08:00"
+    },
+    {
+      "id": "a9234def9c63ec18",
+      "title": "晚学盲言（别册导读版）：全二册",
+      "link": "https://book.douban.com/subject/37275351/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "钱穆",
+      "published": "2026-12",
+      "summary": "云南人民出版社 / 198.00 / 精装",
+      "discovered_at": "2026-12-17T14:26:07+08:00"
+    },
+    {
+      "id": "b900096d3a3d6655",
+      "title": "欧·亨利反转故事集",
+      "link": "https://book.douban.com/subject/38575301/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[美] 欧·亨利",
+      "published": "2026-11-1",
+      "summary": "文汇出版社 / 39.00元 / 平装",
+      "discovered_at": "2026-12-17T14:26:07+08:00"
+    },
+    {
+      "id": "80f4897b9d75609b",
+      "title": "我失去了后山",
+      "link": "https://book.douban.com/subject/38540780/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[韩] 朴婉绪",
+      "published": "2026-11",
+      "summary": "上海书店出版社 / 精装",
+      "discovered_at": "2026-12-17T14:26:07+08:00"
+    },
+    {
+      "id": "f5311184504411f3",
+      "title": "何谓日本",
+      "link": "https://book.douban.com/subject/38672362/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[日] 网野善彦",
+      "published": "2026-11",
+      "summary": "广西师范大学出版社 / 68.00元 / 精装",
+      "discovered_at": "2026-12-17T14:26:07+08:00"
+    },
+    {
+      "id": "434c71ac01265195",
+      "title": "寒山之上：一位唐代隐士的诗与觉悟之境",
+      "link": "https://book.douban.com/subject/38540719/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[美] 罗吉伟",
+      "published": "2026-10",
+      "summary": "东方出版中心 / 82元",
+      "discovered_at": "2026-12-17T14:26:07+08:00"
+    },
+    {
+      "id": "be514adf4c0969b8",
+      "title": "卡夫卡的最后审判",
+      "link": "https://book.douban.com/subject/38469452/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[美] 本杰明·巴林特",
+      "published": "2026-10",
+      "summary": "广西师范大学出版社 / 78.00元 / 平装",
+      "discovered_at": "2026-12-17T14:26:07+08:00"
+    },
     {
       "id": "e34308515f8e8e60",
       "title": "小动物学历史：方法、脑洞与读后感",
@@ -356,36 +426,6 @@
       "discovered_at": "2026-12-11T23:38:06+08:00"
     },
     {
-      "id": "0e39cad7f9f6fccf",
-      "title": "赌徒",
-      "link": "https://book.douban.com/subject/38589692/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[俄]陀思妥耶夫斯基",
-      "published": "2026-11-1",
-      "summary": "文汇出版社 / 45.00元 / 平装",
-      "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
-      "id": "a054241a68e38c5b",
-      "title": "现实的社会建构：知识社会学论纲",
-      "link": "https://book.douban.com/subject/38381126/",
-      "source": "豆瓣新书速递 · 社会纪实",
-      "author": "[美] 彼得·伯格 / [美] 托马斯·卢克曼",
-      "published": "2026-11-1",
-      "summary": "北京大学出版社 / 精装",
-      "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
-      "id": "344d0f5719662703",
-      "title": "贝琳达的玫瑰花",
-      "link": "https://book.douban.com/subject/38923787/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[意]伊塔洛·卡尔维诺 编著",
-      "published": "2026-11",
-      "summary": "中国中福会出版社 / 27.00元 / 平装",
-      "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
       "id": "89b5ea170adb6242",
       "title": "江湖消亡史：过河卒",
       "link": "https://book.douban.com/subject/38575716/",
@@ -394,96 +434,6 @@
       "published": "2026-11",
       "summary": "北京联合出版公司 / 59.80元 / 平装",
       "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
-      "id": "dfb8d1ad7929c219",
-      "title": "在绳上",
-      "link": "https://book.douban.com/subject/38565012/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[匈]特雷齐娅·莫拉",
-      "published": "2026-11",
-      "summary": "广西师范大学出版社 / 68 / 平装",
-      "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
-      "id": "a9784c5492717279",
-      "title": "十种卡夫卡",
-      "link": "https://book.douban.com/subject/38910525/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[捷克]马伊亚·赫鲁什卡",
-      "published": "2026-11",
-      "summary": "上海文艺出版社 / 58 / 平装",
-      "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
-      "id": "4545ee9d45bf0997",
-      "title": "生于女人：母亲身份作为经验与规制",
-      "link": "https://book.douban.com/subject/38617182/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[美]艾德里安·里奇",
-      "published": "2026-10-1",
-      "summary": "人民文学出版社 / 69.00元 / 平装",
-      "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
-      "id": "d9d50fc571950050",
-      "title": "追忆往还录：普鲁斯特、纪德通信集",
-      "link": "https://book.douban.com/subject/38651057/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[法]马塞尔·普鲁斯特 / [法]安德烈·纪德",
-      "published": "2026-10",
-      "summary": "四川文艺出版社 / 49.00元 / 精装",
-      "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
-      "id": "718f80e89e7fba6d",
-      "title": "寂静的重量：西方艺术名作细读",
-      "link": "https://book.douban.com/subject/38377388/",
-      "source": "豆瓣新书速递 · 艺术设计",
-      "author": "",
-      "published": "2026-10",
-      "summary": "生活·读书·新知三联书店 / 85.00元 / 平装",
-      "discovered_at": "2026-12-10T22:46:50+08:00"
-    },
-    {
-      "id": "62209d9c8f7d742e",
-      "title": "爱的话语是想象界的话语：重读罗兰·巴特",
-      "link": "https://book.douban.com/subject/38674765/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "吴琼",
-      "published": "2026-10",
-      "summary": "上海三联书店 / 78.00元 / 双封空脊锁线",
-      "discovered_at": "2026-12-09T19:53:36+08:00"
-    },
-    {
-      "id": "45d037fffeede587",
-      "title": "他者的单语状况，或起源的补缀",
-      "link": "https://book.douban.com/subject/38991971/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[法]雅克·德里达",
-      "published": "2026-10",
-      "summary": "西北大学出版社 / 56.00元 / 精装",
-      "discovered_at": "2026-12-09T19:53:36+08:00"
-    },
-    {
-      "id": "4a4ac2deec7193b8",
-      "title": "亲爱的朋友，亲爱的园丁：生活与园艺通信集",
-      "link": "https://book.douban.com/subject/39019703/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[英]克里斯托弗·劳埃德 / [英]贝丝·查托",
-      "published": "2026-12",
-      "summary": "上海文艺出版社 / 78.00 / 平装",
-      "discovered_at": "2026-12-07T16:48:58+08:00"
-    },
-    {
-      "id": "410e1ddc022f7faf",
-      "title": "中国美术与朝代时间",
-      "link": "https://book.douban.com/subject/38522006/",
-      "source": "豆瓣新书速递 · 艺术设计",
-      "author": "[美] 巫鸿",
-      "published": "2026-12",
-      "summary": "生活·读书·新知三联书店 / 128.00元 / 精装",
-      "discovered_at": "2026-12-07T16:48:58+08:00"
     }
   ]
 }
