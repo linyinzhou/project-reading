@@ -1,10 +1,73 @@
 {
-  "generated_at": "2026-12-18T13:47:58+08:00",
+  "generated_at": "2026-12-19T13:39:33+08:00",
   "timezone": "Asia/Shanghai",
-  "fetched_count": 92,
-  "matched_count": 71,
-  "source_errors": [],
+  "fetched_count": 53,
+  "matched_count": 53,
+  "source_errors": [
+    "豆瓣新书速递 · 文学: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "豆瓣新书速递 · 社会纪实: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ],
   "books": [
+    {
+      "id": "ee0b20690a38677e",
+      "title": "语言为镜：语言如何折射出不同的世界",
+      "link": "https://book.douban.com/subject/38672038/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[以] 盖伊·多伊彻",
+      "published": "2026-11",
+      "summary": "北京联合出版公司 / 72.00元 / 平装",
+      "discovered_at": "2026-12-19T13:39:33+08:00"
+    },
+    {
+      "id": "2674778cfe8479bb",
+      "title": "被偷走的树",
+      "link": "https://book.douban.com/subject/38627394/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[韩] 梁址允",
+      "published": "2026-11",
+      "summary": "新星出版社 / 68 / 平装",
+      "discovered_at": "2026-12-19T13:39:33+08:00"
+    },
+    {
+      "id": "543fbdea275cb62c",
+      "title": "寻宋：读史访古十万里",
+      "link": "https://book.douban.com/subject/39019798/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "吴铮强",
+      "published": "2026-10-30",
+      "summary": "重庆出版社 / 89.00 / 精装",
+      "discovered_at": "2026-12-19T13:39:33+08:00"
+    },
+    {
+      "id": "263736e05044f60d",
+      "title": "自由之火：黑暗时代的哲学救赎 1933—1943",
+      "link": "https://book.douban.com/subject/38616053/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[德] 沃尔夫拉姆·艾伦伯格",
+      "published": "2026-10",
+      "summary": "上海文艺出版社 / 88.00元 / 平装",
+      "discovered_at": "2026-12-19T13:39:33+08:00"
+    },
+    {
+      "id": "718f80e89e7fba6d",
+      "title": "寂静的重量：西方艺术名作细读",
+      "link": "https://book.douban.com/subject/38377388/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "",
+      "published": "2026-10",
+      "summary": "生活·读书·新知三联书店 / 85.00元 / 平装",
+      "discovered_at": "2026-12-19T13:39:33+08:00"
+    },
+    {
+      "id": "4fdfb7ca0b90f2e8",
+      "title": "威尼斯的石头：基础，大海的故事，衰落",
+      "link": "https://book.douban.com/subject/37470541/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "[英] 约翰·罗斯金",
+      "published": "2026-10",
+      "summary": "上海三联书店 / 298.00元 / 精装",
+      "discovered_at": "2026-12-19T13:39:33+08:00"
+    },
     {
       "id": "bc4f0fe477bee8de",
       "title": "过平原",
@@ -350,7 +413,7 @@
       "title": "马格利特的思想实验室",
       "link": "https://book.douban.com/subject/38993261/",
       "source": "豆瓣新书速递 · 艺术设计",
-      "author": "〔比利时〕格扎维埃·卡诺纳 / 〔比利时〕朱莉·瓦塞热",
+      "author": "[比利时]格扎维埃·卡诺纳 / [比利时]朱莉·瓦塞热",
       "published": "2026-11",
       "summary": "四川美术出版社 / 208 / 精装",
       "discovered_at": "2026-12-12T23:00:37+08:00"
@@ -363,66 +426,6 @@
       "author": "夏桑",
       "published": "2026-11",
       "summary": "新星出版社 / 68.00元 / 平装",
-      "discovered_at": "2026-12-12T23:00:37+08:00"
-    },
-    {
-      "id": "bfa819bf90cb34a1",
-      "title": "世界的心已是一团不灭的火：罗马尼亚当代抒情诗选",
-      "link": "https://book.douban.com/subject/38995327/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[罗马尼亚] 卢齐安·布拉加 等",
-      "published": "2026-11",
-      "summary": "花城出版社",
-      "discovered_at": "2026-12-12T23:00:37+08:00"
-    },
-    {
-      "id": "046e0c459e9d2ee3",
-      "title": "《论语》的形成：出土文献孔子语录研究",
-      "link": "https://book.douban.com/subject/39006245/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "",
-      "published": "2026-11",
-      "summary": "中华书局 / 精装",
-      "discovered_at": "2026-12-12T23:00:37+08:00"
-    },
-    {
-      "id": "e39672054040462b",
-      "title": "布莱希特戏剧选",
-      "link": "https://book.douban.com/subject/38553181/",
-      "source": "豆瓣新书速递 · 艺术设计",
-      "author": "[德] 贝尔托特·布莱希特",
-      "published": "2026-10",
-      "summary": "商务印书馆 / 295 / 口袋本带函套",
-      "discovered_at": "2026-12-12T23:00:37+08:00"
-    },
-    {
-      "id": "e712cdded9cbe225",
-      "title": "制造家庭主妇：家务如何成为无偿劳动",
-      "link": "https://book.douban.com/subject/38480516/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[德] 艾芙克·鲁尔弗",
-      "published": "2026-10",
-      "summary": "东方出版中心 / 69.80元",
-      "discovered_at": "2026-12-12T23:00:37+08:00"
-    },
-    {
-      "id": "78c914fa3ccf30a9",
-      "title": "伍尔夫精选集",
-      "link": "https://book.douban.com/subject/38590856/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "弗吉尼亚·伍尔夫",
-      "published": "2026-10",
-      "summary": "译林出版社 / 238.00元 / 精装",
-      "discovered_at": "2026-12-12T23:00:37+08:00"
-    },
-    {
-      "id": "e27ad0c47e835cbd",
-      "title": "主权的诞生：君主、法学家与主权理论（1158—1603）",
-      "link": "https://book.douban.com/subject/37494221/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "郭逸豪",
-      "published": "2026-10",
-      "summary": "商务印书馆 / 98.00 / 平装",
       "discovered_at": "2026-12-12T23:00:37+08:00"
     },
     {
