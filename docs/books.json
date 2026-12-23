@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-22T14:57:38+08:00",
+  "generated_at": "2026-12-23T14:26:11+08:00",
   "timezone": "Asia/Shanghai",
-  "fetched_count": 91,
-  "matched_count": 72,
+  "fetched_count": 90,
+  "matched_count": 71,
   "source_errors": [],
   "books": [
+    {
+      "id": "39e63dbd5ffbf580",
+      "title": "精神分析中的生与死",
+      "link": "https://book.douban.com/subject/38923478/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[法] 让·拉普朗什",
+      "published": "2026-12",
+      "summary": "上海社会科学院出版社 / 55.00元 / 平装",
+      "discovered_at": "2026-12-23T14:26:11+08:00"
+    },
+    {
+      "id": "602d4b40d445503b",
+      "title": "布鲁塞尔一家人",
+      "link": "https://book.douban.com/subject/38612553/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[比利时]香特尔·阿克曼",
+      "published": "2026-12",
+      "summary": "四川文艺出版社 / 36.00 / 平装",
+      "discovered_at": "2026-12-23T14:26:11+08:00"
+    },
+    {
+      "id": "afe503213a7a3f88",
+      "title": "半农书翰",
+      "link": "https://book.douban.com/subject/38520539/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "刘半农 著 / 夏寅 整理",
+      "published": "2026-11",
+      "summary": "商务印书馆 / 58.00元 / 精装",
+      "discovered_at": "2026-12-23T14:26:11+08:00"
+    },
+    {
+      "id": "bde7450c63de3b70",
+      "title": "南风雾露",
+      "link": "https://book.douban.com/subject/39027727/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "林树京",
+      "published": "2026-10",
+      "summary": "作家出版社 / 58.00元 / 平装",
+      "discovered_at": "2026-12-23T14:26:11+08:00"
+    },
     {
       "id": "7b5674ad7d8b48a9",
       "title": "约翰·契弗日记",
@@ -453,46 +493,6 @@
       "author": "李鸣飞",
       "published": "2027-1",
       "summary": "广西师范大学出版社 / 55.00 / 平装",
-      "discovered_at": "2026-12-16T03:46:45+08:00"
-    },
-    {
-      "id": "b0da8ae43e324268",
-      "title": "余下的，便是我的余生",
-      "link": "https://book.douban.com/subject/38591488/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[美] 亚历山大·黑蒙",
-      "published": "2026-12",
-      "summary": "上海人民出版社 / 69.00元 / 精装",
-      "discovered_at": "2026-12-16T03:46:45+08:00"
-    },
-    {
-      "id": "3d4a7522d35ad8e0",
-      "title": "未见坂",
-      "link": "https://book.douban.com/subject/38212423/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "堀江敏幸",
-      "published": "2026-11",
-      "summary": "湖南文艺出版社 / 45 / 平装",
-      "discovered_at": "2026-12-16T03:46:45+08:00"
-    },
-    {
-      "id": "665601f7cbca6ee2",
-      "title": "堂吉诃德：袖珍插图本",
-      "link": "https://book.douban.com/subject/38990624/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[西] 塞万提斯",
-      "published": "2026-11",
-      "summary": "云南人民出版社 / 138.00元 / 平装",
-      "discovered_at": "2026-12-16T03:46:45+08:00"
-    },
-    {
-      "id": "0e3584e84e4f5520",
-      "title": "情有可原",
-      "link": "https://book.douban.com/subject/37938905/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[美] 乔伊斯·卡罗尔·欧茨",
-      "published": "2026-10",
-      "summary": "北京联合出版公司 / 85.00元 / 平装",
       "discovered_at": "2026-12-16T03:46:45+08:00"
     }
   ]
