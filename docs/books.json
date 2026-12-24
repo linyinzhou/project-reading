@@ -1,10 +1,100 @@
 {
-  "generated_at": "2026-12-23T14:26:11+08:00",
+  "generated_at": "2026-12-24T14:36:05+08:00",
   "timezone": "Asia/Shanghai",
   "fetched_count": 90,
-  "matched_count": 71,
+  "matched_count": 70,
   "source_errors": [],
   "books": [
+    {
+      "id": "ae0e407aadaca2b1",
+      "title": "故土",
+      "link": "https://book.douban.com/subject/39016345/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[美] 布克哈德·比尔格",
+      "published": "2027-1",
+      "summary": "文汇出版社 / 69 / 平装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
+    {
+      "id": "96429a4cd5219ad3",
+      "title": "被噤声的音乐：肖斯塔科维奇和他的十五首弦乐四重奏",
+      "link": "https://book.douban.com/subject/37835737/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "[美] 温迪·莱塞",
+      "published": "2026-12",
+      "summary": "江苏人民出版社 / 88 / 平装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
+    {
+      "id": "309d4020d661ba7b",
+      "title": "碎片的剩余：与当代文学史有关",
+      "link": "https://book.douban.com/subject/39008034/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "洪子诚",
+      "published": "2026-12",
+      "summary": "北京大学出版社 / 118.00元 / 精装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
+    {
+      "id": "0a95b34bae9c869d",
+      "title": "法国人民史：从百年战争至今",
+      "link": "https://book.douban.com/subject/38584791/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[法] 热拉尔·努瓦利耶",
+      "published": "2026-12",
+      "summary": "浙江人民出版社 / 精装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
+    {
+      "id": "91661c58b05e9fc3",
+      "title": "螃蟹挥钳而来",
+      "link": "https://book.douban.com/subject/38904204/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "杨雪菲",
+      "published": "2026-11",
+      "summary": "人民文学出版社 / 46 / 平装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
+    {
+      "id": "82a93c7f707f377b",
+      "title": "潮涌东南：江浙教育界与五四新文化运动",
+      "link": "https://book.douban.com/subject/38926073/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "徐佳贵",
+      "published": "2026-11",
+      "summary": "上海人民出版社 / 148.00 / 平装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
+    {
+      "id": "b583e7c8c0d734fe",
+      "title": "不完美母女",
+      "link": "https://book.douban.com/subject/39007807/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[韩]李书修",
+      "published": "2026-11",
+      "summary": "四川文艺出版社 / 48.00元 / 平装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
+    {
+      "id": "bffe9cc8f3c7b7e3",
+      "title": "西方神秘学传统",
+      "link": "https://book.douban.com/subject/38535483/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[英] 尼古拉斯·古德里克-克拉克",
+      "published": "2026-10",
+      "summary": "商务印书馆 / 95.00元 / 精装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
+    {
+      "id": "21ad411f5ff1873f",
+      "title": "艺术重要：海德格尔《艺术作品的本源》评注",
+      "link": "https://book.douban.com/subject/38546500/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "[美] 卡斯滕·哈里斯",
+      "published": "2026-10",
+      "summary": "上海人民出版社 / 78.00元 / 平装",
+      "discovered_at": "2026-12-24T14:36:05+08:00"
+    },
     {
       "id": "39e63dbd5ffbf580",
       "title": "精神分析中的生与死",
@@ -414,86 +504,6 @@
       "published": "2026-11",
       "summary": "商务印书馆 / 精装",
       "discovered_at": "2026-12-18T13:47:58+08:00"
-    },
-    {
-      "id": "390fe6e1c10f14d1",
-      "title": "流动的草原：联结欧亚的人群与思想",
-      "link": "https://book.douban.com/subject/38936014/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[澳] 沃里克·鲍尔",
-      "published": "2027-1",
-      "summary": "北京大学出版社 / 178.00元",
-      "discovered_at": "2026-12-17T14:26:07+08:00"
-    },
-    {
-      "id": "a9234def9c63ec18",
-      "title": "晚学盲言（别册导读版）：全二册",
-      "link": "https://book.douban.com/subject/37275351/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "钱穆",
-      "published": "2026-12",
-      "summary": "云南人民出版社 / 198.00 / 精装",
-      "discovered_at": "2026-12-17T14:26:07+08:00"
-    },
-    {
-      "id": "b900096d3a3d6655",
-      "title": "欧·亨利反转故事集",
-      "link": "https://book.douban.com/subject/38575301/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[美] 欧·亨利",
-      "published": "2026-11-1",
-      "summary": "文汇出版社 / 39.00元 / 平装",
-      "discovered_at": "2026-12-17T14:26:07+08:00"
-    },
-    {
-      "id": "80f4897b9d75609b",
-      "title": "我失去了后山",
-      "link": "https://book.douban.com/subject/38540780/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[韩] 朴婉绪",
-      "published": "2026-11",
-      "summary": "上海书店出版社 / 精装",
-      "discovered_at": "2026-12-17T14:26:07+08:00"
-    },
-    {
-      "id": "f5311184504411f3",
-      "title": "何谓日本",
-      "link": "https://book.douban.com/subject/38672362/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[日] 网野善彦",
-      "published": "2026-11",
-      "summary": "广西师范大学出版社 / 68.00元 / 精装",
-      "discovered_at": "2026-12-17T14:26:07+08:00"
-    },
-    {
-      "id": "434c71ac01265195",
-      "title": "寒山之上：一位唐代隐士的诗与觉悟之境",
-      "link": "https://book.douban.com/subject/38540719/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[美] 罗吉伟",
-      "published": "2026-10",
-      "summary": "东方出版中心 / 82元",
-      "discovered_at": "2026-12-17T14:26:07+08:00"
-    },
-    {
-      "id": "be514adf4c0969b8",
-      "title": "卡夫卡的最后审判",
-      "link": "https://book.douban.com/subject/38469452/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[美] 本杰明·巴林特",
-      "published": "2026-10",
-      "summary": "广西师范大学出版社 / 78.00元 / 平装",
-      "discovered_at": "2026-12-17T14:26:07+08:00"
-    },
-    {
-      "id": "e34308515f8e8e60",
-      "title": "小动物学历史：方法、脑洞与读后感",
-      "link": "https://book.douban.com/subject/39130449/",
-      "source": "豆瓣新书速递 · 社会纪实",
-      "author": "李鸣飞",
-      "published": "2027-1",
-      "summary": "广西师范大学出版社 / 55.00 / 平装",
-      "discovered_at": "2026-12-16T03:46:45+08:00"
     }
   ]
 }
