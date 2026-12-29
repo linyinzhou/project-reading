@@ -1,10 +1,90 @@
 {
-  "generated_at": "2026-12-28T15:16:06+08:00",
+  "generated_at": "2026-12-29T15:35:25+08:00",
   "timezone": "Asia/Shanghai",
   "fetched_count": 90,
-  "matched_count": 70,
+  "matched_count": 69,
   "source_errors": [],
   "books": [
+    {
+      "id": "95909ee3e769efe2",
+      "title": "植物猎人的种子袋",
+      "link": "https://book.douban.com/subject/38672119/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "周琰",
+      "published": "2027-1",
+      "summary": "光启书局 / 138.00元 / 精装",
+      "discovered_at": "2026-12-29T15:35:25+08:00"
+    },
+    {
+      "id": "13a75aa373013202",
+      "title": "“新闻互竞”：明代时事的记录与传播",
+      "link": "https://book.douban.com/subject/39007381/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "胡丹",
+      "published": "2026-12",
+      "summary": "广西师范大学出版社 / 89 / 精装",
+      "discovered_at": "2026-12-29T15:35:25+08:00"
+    },
+    {
+      "id": "344d0f5719662703",
+      "title": "贝琳达的玫瑰花",
+      "link": "https://book.douban.com/subject/38923787/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[意]伊塔洛·卡尔维诺 编著",
+      "published": "2026-11",
+      "summary": "中国中福会出版社 / 27.00元 / 平装",
+      "discovered_at": "2026-12-29T15:35:25+08:00"
+    },
+    {
+      "id": "e0e83daf6c40569b",
+      "title": "瞳中剑",
+      "link": "https://book.douban.com/subject/38627395/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "夏桑",
+      "published": "2026-11",
+      "summary": "新星出版社 / 68.00元 / 平装",
+      "discovered_at": "2026-12-29T15:35:25+08:00"
+    },
+    {
+      "id": "89b5ea170adb6242",
+      "title": "江湖消亡史：过河卒",
+      "link": "https://book.douban.com/subject/38575716/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "慕容无言",
+      "published": "2026-11",
+      "summary": "北京联合出版公司 / 59.80元 / 平装",
+      "discovered_at": "2026-12-29T15:35:25+08:00"
+    },
+    {
+      "id": "80f4897b9d75609b",
+      "title": "我失去了后山",
+      "link": "https://book.douban.com/subject/38540780/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[韩] 朴婉绪",
+      "published": "2026-11",
+      "summary": "上海书店出版社 / 精装",
+      "discovered_at": "2026-12-29T15:35:25+08:00"
+    },
+    {
+      "id": "10f36bbe7cc3ca33",
+      "title": "《论语》：心之镜",
+      "link": "https://book.douban.com/subject/38930469/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "[日] 乔秀岩",
+      "published": "2026-11",
+      "summary": "生活·读书·新知三联书店 / 49.00元 / 平装",
+      "discovered_at": "2026-12-29T15:35:25+08:00"
+    },
+    {
+      "id": "2e7361333ea3d66d",
+      "title": "卡夫卡：为生而写",
+      "link": "https://book.douban.com/subject/38553865/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[德] 吕迪格·萨弗兰斯基",
+      "published": "2026-10",
+      "summary": "广西师范大学出版社 / 68.00元 / 精装",
+      "discovered_at": "2026-12-29T15:35:25+08:00"
+    },
     {
       "id": "70ba26deee31d7e2",
       "title": "鲸歌",
@@ -454,86 +534,6 @@
       "published": "2026-10",
       "summary": "作家出版社 / 58.00元 / 平装",
       "discovered_at": "2026-12-23T14:26:11+08:00"
-    },
-    {
-      "id": "7b5674ad7d8b48a9",
-      "title": "约翰·契弗日记",
-      "link": "https://book.douban.com/subject/38480545/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[美] 约翰·契弗",
-      "published": "2026-11",
-      "summary": "译林出版社 / 108 / 精装",
-      "discovered_at": "2026-12-22T14:57:38+08:00"
-    },
-    {
-      "id": "4ac895cea8806475",
-      "title": "理解人体结构I：表现人体形态、功能及动作的实用解剖书",
-      "link": "https://book.douban.com/subject/39007757/",
-      "source": "豆瓣新书速递 · 艺术设计",
-      "author": "[美] 瓦莱丽·L. 温斯洛",
-      "published": "2026-11",
-      "summary": "湖南美术出版社 / 188.00元 / 空脊平装",
-      "discovered_at": "2026-12-22T14:57:38+08:00"
-    },
-    {
-      "id": "4d3cd65acaa33c32",
-      "title": "濒死的地球",
-      "link": "https://book.douban.com/subject/38672275/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[美] 杰克·万斯",
-      "published": "2026-11",
-      "summary": "新星出版社 / 52.00元 / 平装",
-      "discovered_at": "2026-12-22T14:57:38+08:00"
-    },
-    {
-      "id": "d0b27fb3566835d4",
-      "title": "春醪集",
-      "link": "https://book.douban.com/subject/38673149/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "梁遇春",
-      "published": "2026-11",
-      "summary": "上海译文出版社 / 39 / 精装",
-      "discovered_at": "2026-12-22T14:57:38+08:00"
-    },
-    {
-      "id": "45cbb7a1ab7adc7c",
-      "title": "凯尔特的薄暮",
-      "link": "https://book.douban.com/subject/38673137/",
-      "source": "豆瓣新书速递 · 文学",
-      "author": "[爱尔兰] W. B.叶芝",
-      "published": "2026-11",
-      "summary": "上海译文出版社 / 68 / 精装",
-      "discovered_at": "2026-12-22T14:57:38+08:00"
-    },
-    {
-      "id": "f37eb32cc403d43b",
-      "title": "浊污之杯",
-      "link": "https://book.douban.com/subject/38460768/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[美] 罗柏·杰克森·班奈特",
-      "published": "2026-10",
-      "summary": "天地出版社 / 84.00元 / 平装",
-      "discovered_at": "2026-12-22T14:57:38+08:00"
-    },
-    {
-      "id": "d79a437fdbc293b0",
-      "title": "冲突中的族群",
-      "link": "https://book.douban.com/subject/37264911/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[美] 唐纳德·L.霍罗威茨",
-      "published": "2026-10",
-      "summary": "译林出版社 / 188元 / 平装",
-      "discovered_at": "2026-12-22T14:57:38+08:00"
-    },
-    {
-      "id": "8c855588d4aa4d97",
-      "title": "文本网络中的历史编纂：《类编皇朝中兴大事记讲义》与宋元之际南宋史知识的“再生产”",
-      "link": "https://book.douban.com/subject/39009831/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "杨光",
-      "published": "2026",
-      "summary": "上海人民出版社",
-      "discovered_at": "2026-12-22T14:57:38+08:00"
     }
   ]
 }
