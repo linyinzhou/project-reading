@@ -1,10 +1,60 @@
 {
-  "generated_at": "2026-12-31T15:07:25+08:00",
+  "generated_at": "2027-01-01T15:30:12+08:00",
   "timezone": "Asia/Shanghai",
   "fetched_count": 92,
-  "matched_count": 75,
+  "matched_count": 72,
   "source_errors": [],
   "books": [
+    {
+      "id": "944ea89632c44f74",
+      "title": "爱欲苦甜",
+      "link": "https://book.douban.com/subject/38175819/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[加] 安妮·卡森",
+      "published": "2027-1",
+      "summary": "译林出版社 / 68.00 / 精装",
+      "discovered_at": "2027-01-01T15:30:12+08:00"
+    },
+    {
+      "id": "3b04d1edeebc799d",
+      "title": "荷园主人：八大山人的艺术与人生",
+      "link": "https://book.douban.com/subject/39017375/",
+      "source": "豆瓣新书速递 · 艺术设计",
+      "author": "[美]王方宇 / [美]班宗华",
+      "published": "2026-12",
+      "summary": "上海书画出版社 / 268.00元 / 平装",
+      "discovered_at": "2027-01-01T15:30:12+08:00"
+    },
+    {
+      "id": "602d4b40d445503b",
+      "title": "布鲁塞尔一家人",
+      "link": "https://book.douban.com/subject/38612553/",
+      "source": "豆瓣新书速递 · 小说",
+      "author": "[比利时]香特尔·阿克曼",
+      "published": "2026-12",
+      "summary": "四川文艺出版社 / 36.00 / 平装",
+      "discovered_at": "2027-01-01T15:30:12+08:00"
+    },
+    {
+      "id": "30f5c143e29e9f85",
+      "title": "张岱大传：腐朽晚明和幻灭江南",
+      "link": "https://book.douban.com/subject/39048204/",
+      "source": "豆瓣新书速递 · 历史文化",
+      "author": "霍俊明",
+      "published": "2026-11",
+      "summary": "重庆出版社 / 68.00元 / 平装",
+      "discovered_at": "2027-01-01T15:30:12+08:00"
+    },
+    {
+      "id": "be514adf4c0969b8",
+      "title": "卡夫卡的最后审判",
+      "link": "https://book.douban.com/subject/38469452/",
+      "source": "豆瓣新书速递 · 文学",
+      "author": "[美] 本杰明·巴林特",
+      "published": "2026-10",
+      "summary": "广西师范大学出版社 / 78.00元 / 平装",
+      "discovered_at": "2027-01-01T15:30:12+08:00"
+    },
     {
       "id": "18dd3a9e98fe29bc",
       "title": "伦敦的波希米亚：早期现代主义的社会景观",
@@ -456,16 +506,6 @@
       "discovered_at": "2026-12-26T14:30:39+08:00"
     },
     {
-      "id": "75c722a0287d3bf4",
-      "title": "陈克文的饭局：全面抗战时期大后方的政治应酬",
-      "link": "https://book.douban.com/subject/39011955/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "李有福",
-      "published": "2027-1",
-      "summary": "齐鲁书社 / 58.00 / 平装",
-      "discovered_at": "2026-12-25T14:50:16+08:00"
-    },
-    {
       "id": "e34308515f8e8e60",
       "title": "小动物学历史：方法、脑洞与读后感",
       "link": "https://book.douban.com/subject/39130449/",
@@ -473,76 +513,6 @@
       "author": "李鸣飞",
       "published": "2027-1",
       "summary": "广西师范大学出版社 / 55.00 / 平装",
-      "discovered_at": "2026-12-25T14:50:16+08:00"
-    },
-    {
-      "id": "ef395b73ed075058",
-      "title": "宛如苦橙",
-      "link": "https://book.douban.com/subject/38995360/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[意] 米莱娜·帕尔明特里",
-      "published": "2027-1",
-      "summary": "重庆出版社 / 74.80 / 平装",
-      "discovered_at": "2026-12-25T14:50:16+08:00"
-    },
-    {
-      "id": "52df22732128d2c9",
-      "title": "看得见的，看不见的：走过丝路九国五十一城",
-      "link": "https://book.douban.com/subject/39001498/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "孙佳",
-      "published": "2026-11",
-      "summary": "上海社会科学院出版社 / 68.00元 / 平装",
-      "discovered_at": "2026-12-25T14:50:16+08:00"
-    },
-    {
-      "id": "38c6a29a9ac927b6",
-      "title": "汉画像的世界：图像与谶纬美学",
-      "link": "https://book.douban.com/subject/37502399/",
-      "source": "豆瓣新书速递 · 艺术设计",
-      "author": "朱存明 等",
-      "published": "2026-11",
-      "summary": "商务印书馆 / 188.00元 / 精装",
-      "discovered_at": "2026-12-25T14:50:16+08:00"
-    },
-    {
-      "id": "3d4a7522d35ad8e0",
-      "title": "未见坂",
-      "link": "https://book.douban.com/subject/38212423/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "堀江敏幸",
-      "published": "2026-11",
-      "summary": "湖南文艺出版社 / 45 / 平装",
-      "discovered_at": "2026-12-25T14:50:16+08:00"
-    },
-    {
-      "id": "5879390412c56242",
-      "title": "彼岸过后",
-      "link": "https://book.douban.com/subject/38990623/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[日]夏目漱石",
-      "published": "2026-11",
-      "summary": "湖南文艺出版社 / 59.00元 / 精装",
-      "discovered_at": "2026-12-25T14:50:16+08:00"
-    },
-    {
-      "id": "5dd7e8de9b52f979",
-      "title": "热月巴黎：罗伯斯庇尔的最后24小时",
-      "link": "https://book.douban.com/subject/38501752/",
-      "source": "豆瓣新书速递 · 历史文化",
-      "author": "[英] 科林·琼斯",
-      "published": "2026-10",
-      "summary": "译林出版社 / 108 / 精装",
-      "discovered_at": "2026-12-25T14:50:16+08:00"
-    },
-    {
-      "id": "0e3584e84e4f5520",
-      "title": "情有可原",
-      "link": "https://book.douban.com/subject/37938905/",
-      "source": "豆瓣新书速递 · 小说",
-      "author": "[美] 乔伊斯·卡罗尔·欧茨",
-      "published": "2026-10",
-      "summary": "北京联合出版公司 / 85.00元 / 平装",
       "discovered_at": "2026-12-25T14:50:16+08:00"
     }
   ]
